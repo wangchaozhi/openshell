@@ -1,11 +1,24 @@
+<div align="center">
+
+<img src="assets/icons/openshell.svg" width="96" height="96" alt="OpenShell Logo" />
+
 # OpenShell
 
-English | [简体中文](README-CN.md) | [日本語](README-JP.md)
+**Cross-platform native C++ SSH, SFTP & Telnet terminal client with dual-pane file management**
+
+[![Release](https://img.shields.io/github/v/release/wangchaozhi/openshell?color=007aff&label=Release)](https://github.com/wangchaozhi/openshell/releases)
+[![License](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/wangchaozhi/openshell?style=flat&color=f59e0b)](https://github.com/wangchaozhi/openshell/stargazers)
+
+**English** | [简体中文](README.zh-CN.md) | [日本語](README.ja.md)
+
+[Download Latest](https://github.com/wangchaozhi/openshell/releases/latest)
+
+</div>
 
 OpenShell is a cross-platform SSH / SFTP / Telnet terminal client built with Qt 6, QML, and C++20. It aims for a workflow similar to FinalShell: connection management on the left, multi-tab terminals in the main area, and a local/remote file browser below.
 
 The project is no longer only a UI skeleton. It already includes real SSH sessions, Telnet terminal sessions, terminal rendering, SFTP browsing and transfer operations, remote file open/edit/upload-back workflows, a system tray, and basic localization.
-
 
 ## Screenshots
 
