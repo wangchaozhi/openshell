@@ -10,7 +10,7 @@
 [![License](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](LICENSE)
 [![Stars](https://img.shields.io/github/stars/wangchaozhi/openshell?style=flat&color=f59e0b)](https://github.com/wangchaozhi/openshell/stargazers)
 
-[English](README.md) | [简体中文](README.zh-CN.md) | **日本語**
+[简体中文](README.md) | [English](README.en.md) | **日本語**
 
 [最新版をダウンロード](https://github.com/wangchaozhi/openshell/releases/latest)
 
